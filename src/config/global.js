@@ -92,41 +92,30 @@ export default {
     {
       referencia:
         'Castelló, A. Pino, C. (2019). De la Publicidad a la Comunicación Persuasiva. Esic Editorial.',
-      link:
-        'https://books.google.es/books?hl=es&lr=&id=iPORDwAAQBAJ&oi=fnd&pg=PA18&dq=De+la+Publicidad+a+la+Comunicaci%C3%B3n+Persuasiva.&ots=uUZamFYkQW&sig=N-cM6g8XILA7irxFLNpMvY49AWA#v=onepage&q=De%20la%20Publicidad%20a%20la%20Comunicaci%C3%B3n%20Persuasiva.&f=false',
     },
     {
       referencia:
         'Cardenas A. (2019). ESTRATEGIAS DE COMUNICACIÓN Y MARKETING PARA EL POSICIONAMIENTO DE LA MARCA DE LA EMPRESA “PROELECTRIC”. Tesis.',
-      link:
-        'https://repositorio.puce.edu.ec/server/api/core/bitstreams/598b185e-1683-4c19-99e1-947737e33544/content',
     },
     {
       referencia:
         'Molano. J. (2023 ) Blog. Cómo hacer un plan de comunicación (con ejemplos y plantilla) ',
-      link: 'https://blog.hubspot.es/marketing/crear-plan-comunicacion#que-es',
     },
     {
       referencia:
         'Medina, P. y Ferrer, I. (2014). Dirección Empresarial para Publicitarios. Editorial Dykinson. ',
-      link: '',
     },
     {
       referencia:
         'Reimers Design. (s.f.). Pequeño Diccionario del Diseñador. Consultado el 27 de mayo de 2020 ',
-      link:
-        'https://www.academia.edu/23225540/Peque%C3%B1o_Diccionario_del_Dise%C3%B1ador',
     },
     {
       referencia:
         'Pablo Orellana Nirian , 06 de julio, 2020 Comunicación estratégica. Economipedia.com ',
-      link:
-        'https://economipedia.com/definiciones/comunicacion-estrategica.html',
     },
     {
       referencia:
         'Vilajoana, A., Jiménez, M., González, Z. y Vila, J. (2014). ¿Cómo diseñar una campaña de publicidad? Editorial UOC. ',
-      link: 'https://blog.hubspot.es/marketing/campana-publicitaria',
     },
   ],
   glosario: [
@@ -171,12 +160,13 @@ export default {
       titulo: 'ECOSISTEMA DE RECURSOS EDUCATIVOS DIGITALES',
       autores: [
         {
-          nombre: 'Milady Tatiana Villamil Castellanos ',
-          cargo: 'Responsable del ecosistema',
-          centro: 'Dirección General',
+          nombre: 'Claudia Johanna Gómez Pérez',
+          cargo:
+            'Profesional G06. Responsable Ecosistema Virtual de Recursos Educativos Digitales',
+          centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Claudia Johanna Gómez Pérez',
+          nombre: 'Edison Eduardo Mantilla Cuadros',
           cargo: 'Responsable de línea de producción',
           centro: 'Centro Agroturístico - Regional Santander',
         },
@@ -189,7 +179,6 @@ export default {
           nombre: 'Sandra Paola Morales Páez',
           cargo: 'Evaluadora instruccional',
           centro: 'Centro Agroturístico - Regional Santander',
-          fecha: 'Mayo,2024',
         },
       ],
     },
@@ -202,18 +191,13 @@ export default {
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Leonardo Castellanos Rodriguez',
-          cargo: 'Desarrollador <i>full stack</i>',
+          nombre: 'Lizeth Karina Manchego Suarez',
+          cargo: 'Desarrolladora <em>full stack</em>',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
           nombre: 'Maria Alejandra Vera Briceño',
           cargo: 'Animadora y productora multimedia',
-          centro: 'Centro Agroturístico - Regional Santander',
-        },
-        {
-          nombre: 'Lucenith Pinilla Moreno',
-          cargo: 'Desarrollador <i>full stack</i> junior',
           centro: 'Centro Agroturístico - Regional Santander',
         },
       ],
